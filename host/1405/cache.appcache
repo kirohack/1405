@@ -1,0 +1,16 @@
+CACHE MANIFEST
+# rev 23
+# rev 6
+
+index.html
+../assets/kiro-logo.png
+../assets/kiro-background.webp
+f.ttf
+goldhen.bin
+rpc_worker.js
+
+NETWORK:
+*
+
+FALLBACK:
+index.html index.html
